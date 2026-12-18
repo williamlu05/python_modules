@@ -55,7 +55,7 @@ class SpaceMission(BaseModel):
                 raise ValueError("Not enough experienced member for mission")
 
         if not all(member.is_active for member in self.crew):
-            raise ValueError("All crew members are not active")
+            raise ValueError("Not allcrew members are active")
 
         return self
 

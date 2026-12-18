@@ -29,7 +29,7 @@ class AlienContact(BaseModel):
             raise ValueError("Physical contact not verified")
         if (self.contact_type == ContactType.TELEPATHIC
                 and self.witness_count < 3):
-            raise ValueError("Telepathic contact needs at >= 3 witnesses")
+            raise ValueError("Telepathic contact needs >= 3 witnesses")
         if self.signal_strength > 7.0 and not self.message_received:
             raise ValueError("Incoherent message with signal strength")
         return self
